@@ -23,4 +23,6 @@ Add this to your config.json under "description": above "platforms": if you have
 >     "args": "{STATE}"
 
 >   }]
-*You may change the "name": but not "accessory":
+
+* You may change the "name": but not "accessory":
+* Check out https://github.com/markwj/homebridge-pi to add temp
