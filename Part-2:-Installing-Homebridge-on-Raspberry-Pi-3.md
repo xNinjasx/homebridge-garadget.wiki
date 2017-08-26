@@ -16,7 +16,7 @@ Helpful if you have multiple raspberrypi and want to identify them.
 1. "Finish"
 1. Restart - "Yes"
 
-ssh pi@raspberrypi Use the new password you created. If you changed hostname change that too.
+ssh pi@homebridge Use the new password you created. If you changed hostname change that too.
 
 
 
