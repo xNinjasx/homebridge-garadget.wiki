@@ -12,7 +12,7 @@ https://etcher.io/
 1. Download Rasbian Image (Probably lite)
 _1a.(optional) You can download with desktop to avoid having to do #3._
 2. Burn the image using Etcher
-3. Find the boot and add a extension-less file `ssh` to the root folder
+3. Find the boot and add a extension-less file named `ssh` to the root folder
 4. Pop the SD into Pi
 
 ### Source:
