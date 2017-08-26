@@ -20,15 +20,15 @@ http://www.putty.org/
 
 ### Raspi-config instructions
 1. sudo raspi-config
-1. Select "1 Expand Filesystem" then Ok
+1. Select "7 Advance Options -> A1 Expand Filesystem" then Ok
 1. Select "2 Change User Password"
 1. Select "4 Internationalisation Options"
 1. Change Timezone
 1. American -> Los_Angeles (Pick your own region)
-1. (Optional) "8 Advanced Options" -> "A2 Hostname" Change Hostname from "raspberrypi" to "homebridge"
-Helpful if you have multiple raspberrypi and want to identify them.
+1. (Optional) "2 Hostname" Change Hostname from "raspberrypi" to "homebridge"
+_Helpful if you have multiple raspberrypi and want to identify them._
 1. "Finish"
-1. Restart - "Yes"
+1. Type `sudo shutdown -r now` to reboot
 
 ssh pi@homebridge Use the new password you created. If you changed hostname change that too.
 
