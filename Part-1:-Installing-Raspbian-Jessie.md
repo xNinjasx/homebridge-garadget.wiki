@@ -11,7 +11,7 @@ http://www.putty.org/
 # Install:
 ### Operating System install
 1. Download Rasbian Image (Probably lite)
-> (optional) You can download with desktop to avoid having to do #3.
+`(optional) You can download with desktop to avoid having to do #3.`
 1. Burn the image using Etcher
 1. Find the boot and add a extension-less file named `ssh` to the root folder
 1. Pop the SD into Pi and turn it on. 
