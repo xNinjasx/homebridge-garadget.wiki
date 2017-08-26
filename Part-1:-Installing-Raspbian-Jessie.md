@@ -5,12 +5,16 @@ You can find instructions for [Windows](https://www.raspberrypi.org/documentatio
 
 # Download:
 https://www.raspberrypi.org/downloads/raspbian/
-http://www.tweaking4all.com/software/macosx-software/macosx-apple-pi-baker/
+https://etcher.io/
 
 # Install:
 
-1. Download Rasbian
+1. Download Rasbian Image (Probably lite)
 2. Burn the image using Etcher
 
 ### Source:
 https://www.raspberrypi.org/documentation/installation/installing-images/README.md
+
+### Other:
+http://www.tweaking4all.com/software/macosx-software/macosx-apple-pi-baker/
+Nice way to backup your image and burn. for Mac OSX
