@@ -10,13 +10,13 @@ http://www.putty.org/
 
 # Install:
 ### Operating System install
-1. + Download Rasbian Image (Probably lite)
-1. -(optional) You can download with desktop to avoid having to do #3.
-1. + Burn the image using Etcher
-1. + Find the boot and add a extension-less file named `ssh` to the root folder
-1. + Pop the SD into Pi and turn it on. 
-1. - I am assuming your have it hardwired into your router. 
-1. + use PuTTY to SSH into your Pi
+1. Download Rasbian Image (Probably lite)
+_1.(optional) You can download with desktop to avoid having to do #3._
+1. Burn the image using Etcher
+1. Find the boot and add a extension-less file named `ssh` to the root folder
+1. Pop the SD into Pi and turn it on. 
+_1. I am assuming your have it hardwired into your router. _
+1. use PuTTY to SSH into your Pi
 
 ### Raspi-config instructions
 1. sudo raspi-config
