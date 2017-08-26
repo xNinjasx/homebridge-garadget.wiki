@@ -9,7 +9,7 @@ https://etcher.io/
 http://www.putty.org/
 
 # Install:
-
+### Operating System install
 1. Download Rasbian Image (Probably lite)
 _1a.(optional) You can download with desktop to avoid having to do #3._
 2. Burn the image using Etcher
