@@ -9,7 +9,7 @@ http://www.tweaking4all.com/software/macosx-software/macosx-apple-pi-baker/
 
 # Install:
 
-1. Download Rasbian Jessie With Pixel
+1. Download Rasbian
 2. Burn the image using Etcher
 
 ### Source:
