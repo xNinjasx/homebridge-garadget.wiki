@@ -13,7 +13,7 @@ Puppet will "Configures Homebridge to run as root and start at system boot using
 Add this to your config.json under "description": above "platforms": if you have one.
 
 ### Config.json
-`"accessories": [{
+``"accessories": [{
      "accessory": "Garadget",
      "name": "Garage Door",
      "cloudURL": "https://api.particle.io/v1/devices/",
@@ -22,7 +22,7 @@ Add this to your config.json under "description": above "platforms": if you have
      "bypass": "0",
      "args": "{STATE}"
 
-   }]`
+   }]``
 
 * You may change the "name": but not "accessory":
 * Check out https://github.com/markwj/homebridge-pi to add temp
