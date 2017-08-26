@@ -1,26 +1,25 @@
 # Prerequisites:
+*Using puppet to automate most of the homebridge install
 
 # Downloads
 
 # Install
-
-sudo raspi-config
-
-1. Select "1 Expand Filesystem" then Ok
-1. Select "2 Change User Password"
-1. Select "4 Internationalisation Options"
-1. Change Timezone
-1. American -> Los_Angeles (Pick your own region)
-1. (Optional) "8 Advanced Options" -> "A2 Hostname" Change Hostname from "raspberrypi" to "homebridge"
-Helpful if you have multiple raspberrypi and want to identify them.
-1. "Finish"
-1. Restart - "Yes"
-
-ssh pi@homebridge Use the new password you created. If you changed hostname change that too.
+Run the following commands in the terminal
+1. sudo su
+1. apt-get update
+1. apt-get install puppet
+1. puppet module install puppetlabs-apt
+1. puppet module install puppet-nodejs
+1. puppet module install dustinrue-homebridgepi
+1. nano homebridge.pp
+1. type `include homebridgepi` then ^X (ctrl + X)
+1. `Y` for yes to save then enter to write the file as homebridge.pp
+1. run `puppet apply homebridge.pp`
 
 
-
-systemctl status homebridge
+## Check to see if its running now
+1. systemctl status homebridge
+1. Ctrl + Z to stop
 
 ### Source:
 https://blog.dustinrue.com/2016/10/install-homebridge-on-raspberrypi-with-puppet/
